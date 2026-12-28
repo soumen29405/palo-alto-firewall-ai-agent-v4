@@ -1,0 +1,5 @@
+name,device,vsys,rulebase,disabled,from_zone,to_zone,source,destination,application,service,action,advanced_match,hits,observation_days,counter_reset
+allow-web,fw-demo,vsys1,local,no,trust,untrust,any,web,web-browsing,application-default,allow,none,100,90,no
+allow-web-copy,fw-demo,vsys1,local,no,trust,untrust,any,web,web-browsing,application-default,allow,none,0,90,no
+allow-web-specific,fw-demo,vsys1,local,no,trust,untrust,host-a,web,web-browsing,application-default,allow,none,,,unknown
+allow-mail,fw-demo,vsys1,local,no,trust,untrust,any,mail,smtp,application-default,allow,none,25,90,no
